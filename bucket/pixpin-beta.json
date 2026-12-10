@@ -1,5 +1,5 @@
 {
-    "version": "3.7.3.0",
+    "version": "3.7.4.5",
     "description": "强大且免费的截图贴图工具。",
     "homepage": "https://pixpin.cn/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://download.pixpin.cn/PixPin_win_3.7.3.0.zip",
-            "hash": "3e4f1d788e58c5e5d595a91a1a0b443526b7fb36ce97f6077e4937c2b693dbb9"
+            "url": "https://download.pixpin.cn/PixPin_win_3.7.4.5.zip",
+            "hash": "88f4a05871f7dc9be469cb0141e41efbbc63bd3bf710e80f5ff318c18494d586"
         }
     },
     "extract_dir": "PixPin",
