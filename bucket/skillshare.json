@@ -1,0 +1,28 @@
+{
+    "version": "0.38.6",
+    "description": "Sync skills across all AI CLI tools with one command and simplify team sharing. Supporting Claude Code, OpenClaw, OpenCode & more",
+    "homepage": "https://github.com/runkids/skillshare",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/runkids/skillshare/releases/download/v0.38.6/skillshare_0.38.6_windows_amd64.zip",
+            "hash": "63af5fc4a937d6ffef7da68b43f17d4bc72280a28c55a85fa5e7bebcaa93d27a"
+        },
+        "arm64": {
+            "url": "https://github.com/runkids/skillshare/releases/download/v0.38.6/skillshare_0.38.6_windows_arm64.zip",
+            "hash": "9cd4361608a2de7e8d045855d0709abc493f123689c3a1a3bfae1e1621cea772"
+        }
+    },
+    "bin": "skillshare.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/runkids/skillshare/releases/download/v$version/skillshare_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/runkids/skillshare/releases/download/v$version/skillshare_$version_windows_arm64.zip"
+            }
+        }
+    }
+}
