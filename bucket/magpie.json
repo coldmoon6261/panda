@@ -1,16 +1,16 @@
 {
-    "version": "0.1.6878",
+    "version": "0.1.6934",
     "description": "Every agent's model. One place.",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-windows-amd64.exe#/magpie.exe",
-            "hash": "cbf86010831c69a513e6aa38faad634aaa65feda3556cbf46967bb46e835d747"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6934/magpie-windows-amd64.exe#/magpie.exe",
+            "hash": "11b8faa33e1e52529b9243739a1dde1c753ac00a225872dcf3711615b2971d61"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6878/magpie-windows-arm64.exe#/magpie.exe",
-            "hash": "96aa9def5d38f75a3509749a4d9b5c82e377af052e295b71014d62fde5641523"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6934/magpie-windows-arm64.exe#/magpie.exe",
+            "hash": "1bbf55f31011f306fefb33acbe826759c68d6136ebea886fa614a8e6b8604a9c"
         }
     },
     "pre_install": [
